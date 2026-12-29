@@ -176,3 +176,42 @@
     .lp-hero { --u: 0.6px; }
     .lp-stats { grid-template-columns: 1fr; }
 }
+
+/* "See how it works" video modal */
+
+.lp-modal {
+    width: min(900px, 92vw);
+    margin: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    overflow: visible;
+}
+
+.lp-modal::backdrop { background: rgba(0, 0, 0, 0.75); }
+
+.lp-modal-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: #000000;
+}
+
+.lp-modal-close {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 0.5rem);
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #121212;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+body:has(.lp-modal[open]) { overflow: hidden; }
